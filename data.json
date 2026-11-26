@@ -1,0 +1,1299 @@
+{
+ "task": "FlapJax Series 3 Q106 \u2014 on-chain audit of treasury FLAPJAX transfers, 2026-11-11 to 2026-11-25 COT (DRAFT \u2014 Nov 19-25 slice only; Nov 11-18 pending)",
+ "taskmarket": {
+  "base_task_id": "0xec16c551eebc61b7477ff85a8e08a2130cc6dbb4901c7ad1ea9f8e6bd65b43df",
+  "reference": null
+ },
+ "treasury": "0x7C34E9e21eE28A49Ff0b84B61774119E6633359f",
+ "token": "0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df",
+ "window": {
+  "start_cot": "2026-11-11 00:00:00",
+  "end_cot": "2026-11-25 23:59:59",
+  "start_utc": "2026-11-11 05:00:00",
+  "end_utc": "2026-11-26 04:59:59",
+  "start_unix": 1794373200,
+  "end_unix": 1795669199
+ },
+ "firstBlock": 132908525,
+ "lastBlock": 135786969,
+ "block_count": 2878445,
+ "coverage": {
+  "covered": [
+   "2026-11-19 (Q103 audit, verified 2026-11-21, receipts re-verified 2026-11-26)",
+   "2026-11-20 (Q104 audit, verified 2026-11-23, receipts re-verified 2026-11-26)",
+   "2026-11-21 to 2026-11-25 (fresh full-range log scan, blocks 134827417-135786969, 1920/1920 chunks, 0 failed)"
+  ],
+  "missing": [
+   "2026-11-11 to 2026-11-18: NOT scanned \u2014 no archive eth_getLogs source reachable from this VM at audit time (see audit.md Limitations). This file is a DRAFT until that slice is added."
+  ],
+  "status": "DRAFT \u2014 PARTIAL (Nov 19-25 of 11-25)"
+ },
+ "transfers": [
+  {
+   "tx": "0x6eeb0f6bcc12c8301151ae9033bce03affcb59da3ea8447e5c33aa9597dc7d76",
+   "block": 134517255,
+   "timestamp_utc": 1795097584,
+   "time_utc": "2026-11-19 14:13:04",
+   "time_cot": "2026-11-19 09:13:04",
+   "to": "0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0xdca584c9e5fb0c2cadea0bcf6f40cd33faa7294d543be4d4dc73e7da64c6a6ac",
+   "block": 134517309,
+   "timestamp_utc": 1795097608,
+   "time_utc": "2026-11-19 14:13:28",
+   "time_cot": "2026-11-19 09:13:28",
+   "to": "0x56b40205e0f8cd49eecb253ae82a5308f45a1cf3",
+   "amount_raw": "15000000000000000000000",
+   "amount_flapjax": 15000
+  },
+  {
+   "tx": "0x4a4d4715336bcda9acdc52a751694a5cbf002b38931f0a68f928bc3e06b79fcd",
+   "block": 134517364,
+   "timestamp_utc": 1795097633,
+   "time_utc": "2026-11-19 14:13:53",
+   "time_cot": "2026-11-19 09:13:53",
+   "to": "0xac958f0925a31a2c3844179ab62f12d480baa76d",
+   "amount_raw": "15000000000000000000000",
+   "amount_flapjax": 15000
+  },
+  {
+   "tx": "0xb3740e7d9ec21caa0467986bb254db0809ad60cad5147bc5282fa17f19a60eab",
+   "block": 134548305,
+   "timestamp_utc": 1795111562,
+   "time_utc": "2026-11-19 18:06:02",
+   "time_cot": "2026-11-19 13:06:02",
+   "to": "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0xdc3b42c6b34c68d1fc94bbc475ccb857a68b34f8e36547df2e0f0b51053a2a91",
+   "block": 134548358,
+   "timestamp_utc": 1795111586,
+   "time_utc": "2026-11-19 18:06:26",
+   "time_cot": "2026-11-19 13:06:26",
+   "to": "0xa4c86f4e9d9ec8990f843aa49470083cece5f908",
+   "amount_raw": "15000000000000000000000",
+   "amount_flapjax": 15000
+  },
+  {
+   "tx": "0xaab1f7bfcfa7ef9f3e641871f318f3ce7e89c4e8146276f24b4f4095eef119f0",
+   "block": 134590662,
+   "timestamp_utc": 1795130625,
+   "time_utc": "2026-11-19 23:23:45",
+   "time_cot": "2026-11-19 18:23:45",
+   "to": "0xaf7f0f0fe64e4304a6e48f89b714b21746f0c0f6",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0x5222ba3fd4d77995809760747b870387a326d65e571aa6cab70c5062628deff4",
+   "block": 134590714,
+   "timestamp_utc": 1795130648,
+   "time_utc": "2026-11-19 23:24:08",
+   "time_cot": "2026-11-19 18:24:08",
+   "to": "0xaf7f0f0fe64e4304a6e48f89b714b21746f0c0f6",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0x992f570e3616a94c6cec3e488da88dc6ecbd5ab6160c4ab0dac139a193f59b1c",
+   "block": 134590766,
+   "timestamp_utc": 1795130672,
+   "time_utc": "2026-11-19 23:24:32",
+   "time_cot": "2026-11-19 18:24:32",
+   "to": "0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0x0cc4ace68ee20844824ab4bee921148ec7f65e8de4547dde300c6312a6a95b90",
+   "block": 134590817,
+   "timestamp_utc": 1795130695,
+   "time_utc": "2026-11-19 23:24:55",
+   "time_cot": "2026-11-19 18:24:55",
+   "to": "0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0xdc412e60c6ccf558d81160cfc43e9afa15c7dcecbf4e0289afe568235cedb36a",
+   "block": 134590868,
+   "timestamp_utc": 1795130718,
+   "time_utc": "2026-11-19 23:25:18",
+   "time_cot": "2026-11-19 18:25:18",
+   "to": "0xfd5efa5c47fb3be071b2fd38fc88dfa30318c5d2",
+   "amount_raw": "15000000000000000000000",
+   "amount_flapjax": 15000
+  },
+  {
+   "tx": "0x129208753d8298f42c584af4796eff3adfba741cd2aaf389494473a6ca56ea0e",
+   "block": 134590926,
+   "timestamp_utc": 1795130744,
+   "time_utc": "2026-11-19 23:25:44",
+   "time_cot": "2026-11-19 18:25:44",
+   "to": "0xca58696564492ef9c3229c89072365b253bda246",
+   "amount_raw": "15000000000000000000000",
+   "amount_flapjax": 15000
+  },
+  {
+   "tx": "0xa24d59b4988d4f90a62e8d6bdf081c07f361568126ae8f6d7c4f4cb5a1522913",
+   "block": 134709832,
+   "timestamp_utc": 1795184274,
+   "time_utc": "2026-11-20 14:17:54",
+   "time_cot": "2026-11-20 09:17:54",
+   "to": "0x3caf985d1ab6fb0f62c5a50e4c696761577a469c",
+   "amount_raw": "250000000000000000000000",
+   "amount_flapjax": 250000
+  },
+  {
+   "tx": "0xb42e9faf7eff6ab7d77c1ac9ef5706e1d77ea9c0a2d4038b70500b30b6af7d9a",
+   "block": 134709882,
+   "timestamp_utc": 1795184297,
+   "time_utc": "2026-11-20 14:18:17",
+   "time_cot": "2026-11-20 09:18:17",
+   "to": "0x8eefb57b8b45e0671aad79226033d24b0456bbd4",
+   "amount_raw": "250000000000000000000000",
+   "amount_flapjax": 250000
+  },
+  {
+   "tx": "0x2abeffbc7ec5a960261a4e4c582060c82f6aa220cc5716c77c3737aea74a958d",
+   "block": 134710095,
+   "timestamp_utc": 1795184393,
+   "time_utc": "2026-11-20 14:19:53",
+   "time_cot": "2026-11-20 09:19:53",
+   "to": "0x3caf985d1ab6fb0f62c5a50e4c696761577a469c",
+   "amount_raw": "50000000000000000000000",
+   "amount_flapjax": 50000
+  },
+  {
+   "tx": "0x38f0029a6347be8105910c0246d5c3ad95a1d7fbb4a8c10e59997d8af9983dd1",
+   "block": 134710146,
+   "timestamp_utc": 1795184416,
+   "time_utc": "2026-11-20 14:20:16",
+   "time_cot": "2026-11-20 09:20:16",
+   "to": "0x8eefb57b8b45e0671aad79226033d24b0456bbd4",
+   "amount_raw": "50000000000000000000000",
+   "amount_flapjax": 50000
+  },
+  {
+   "tx": "0xa58b1b955ae75a9de9ba426fa29ad3f3d283e8d75bd456b2ece1a705b6f3c906",
+   "block": 134710238,
+   "timestamp_utc": 1795184457,
+   "time_utc": "2026-11-20 14:20:57",
+   "time_cot": "2026-11-20 09:20:57",
+   "to": "0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0x5185fdf4881e03fde625f561fe897be4e0af14fd011df14d6d30b08afb46ecf3",
+   "block": 134740868,
+   "timestamp_utc": 1795198245,
+   "time_utc": "2026-11-20 18:10:45",
+   "time_cot": "2026-11-20 13:10:45",
+   "to": "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0x076de3727cf5c15edd283d7712d1775c60841fb5b0b4bea7164014c56b43656a",
+   "block": 134814470,
+   "timestamp_utc": 1795231372,
+   "time_utc": "2026-11-21 03:22:52",
+   "time_cot": "2026-11-20 22:22:52",
+   "to": "0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae",
+   "amount_raw": "100000000000000000000000",
+   "amount_flapjax": 100000
+  },
+  {
+   "tx": "0xa66799aa0988acaf579e19b9cb17501945d3d26a5e515858f33d43d47e4d0848",
+   "block": 134814603,
+   "timestamp_utc": 1795231432,
+   "time_utc": "2026-11-21 03:23:52",
+   "time_cot": "2026-11-20 22:23:52",
+   "to": "0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae",
+   "amount_raw": "50000000000000000000000",
+   "amount_flapjax": 50000
+  },
+  {
+   "tx": "0x0edf63016beaa4171cbd1177259e6b68e5f7fc837a279fee0a887f2e51db142d",
+   "block": 134814738,
+   "timestamp_utc": 1795231493,
+   "time_utc": "2026-11-21 03:24:53",
+   "time_cot": "2026-11-20 22:24:53",
+   "to": "0x7cb74499c67a328df6dec491652faab2aed00bc3",
+   "amount_raw": "15000000000000000000000",
+   "amount_flapjax": 15000
+  },
+  {
+   "tx": "0xa2c6f3b696c06d722f0bd7089575629de4822f9d7ffc5ceb2b5f5402f5bb1da4",
+   "block": 134814786,
+   "timestamp_utc": 1795231514,
+   "time_utc": "2026-11-21 03:25:14",
+   "time_cot": "2026-11-20 22:25:14",
+   "to": "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6",
+   "amount_raw": "15000000000000000000000",
+   "amount_flapjax": 15000
+  },
+  {
+   "tx": "0x44f09f88c144480fc800467cef1107a1fff02225aaff831529d04670bf916846",
+   "block": 134863021,
+   "timestamp_utc": 1795253228,
+   "time_utc": "2026-11-21 09:27:08",
+   "time_cot": "2026-11-21 04:27:08",
+   "to": "0x74dd9fdbf1e6a71d2c427a572950d4f05cf78a3e",
+   "amount_raw": "100000000000000000000000",
+   "amount_flapjax": 100000
+  },
+  {
+   "tx": "0x5fa8198a7fa21d3702f644e745f624aebca3eef448049538e9c54adbe2e9f2f2",
+   "block": 134863167,
+   "timestamp_utc": 1795253294,
+   "time_utc": "2026-11-21 09:28:14",
+   "time_cot": "2026-11-21 04:28:14",
+   "to": "0x74dd9fdbf1e6a71d2c427a572950d4f05cf78a3e",
+   "amount_raw": "50000000000000000000000",
+   "amount_flapjax": 50000
+  },
+  {
+   "tx": "0xe4df09ef5d7156c00d05ce60cc2c3ddeb6a01632f3e5f8a2c4faa418a7d38c2b",
+   "block": 134933973,
+   "timestamp_utc": 1795285173,
+   "time_utc": "2026-11-21 18:19:33",
+   "time_cot": "2026-11-21 13:19:33",
+   "to": "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0x6177d0b783b9ec33612fdb57cf41a1c8f8d1934264a3e7f14bba5b5b14827bfd",
+   "block": 134974355,
+   "timestamp_utc": 1795303349,
+   "time_utc": "2026-11-21 23:22:29",
+   "time_cot": "2026-11-21 18:22:29",
+   "to": "0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0xb3a59b1bbb3a7e30390b2fd5e0d2b958ff5c895119254e3f8708efb353d8f6d0",
+   "block": 135054638,
+   "timestamp_utc": 1795339490,
+   "time_utc": "2026-11-22 09:24:50",
+   "time_cot": "2026-11-22 04:24:50",
+   "to": "0x51a6877756bb4780d5822761266c6384320063ce",
+   "amount_raw": "100000000000000000000000",
+   "amount_flapjax": 100000
+  },
+  {
+   "tx": "0x3516c6b1a2b48aba900f94ad340380c07c811e98974e3f2558936c1cdaa8dc50",
+   "block": 135054783,
+   "timestamp_utc": 1795339555,
+   "time_utc": "2026-11-22 09:25:55",
+   "time_cot": "2026-11-22 04:25:55",
+   "to": "0x51a6877756bb4780d5822761266c6384320063ce",
+   "amount_raw": "50000000000000000000000",
+   "amount_flapjax": 50000
+  },
+  {
+   "tx": "0x3de89d1bf5265f2cc6a1a01a9ae2979f811e509c8a435bfb341d055a33a5e5e4",
+   "block": 135054877,
+   "timestamp_utc": 1795339597,
+   "time_utc": "2026-11-22 09:26:37",
+   "time_cot": "2026-11-22 04:26:37",
+   "to": "0xfb200657f7266157a45dfcc6c09690726daa24e6",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0x17537e9db481e6c298be4aed3035e4b11c385a902e9d4774af8daa82078582ce",
+   "block": 135096014,
+   "timestamp_utc": 1795358115,
+   "time_utc": "2026-11-22 14:35:15",
+   "time_cot": "2026-11-22 09:35:15",
+   "to": "0x89ce01cc21c2cb1ea6b0fe720c3422b9e080b7a6",
+   "amount_raw": "100000000000000000000000",
+   "amount_flapjax": 100000
+  },
+  {
+   "tx": "0x70a0c951f55e79c72a59e64e1d8eeb12c99cae9a000f0acd65e22fcb1ad860b9",
+   "block": 135096202,
+   "timestamp_utc": 1795358200,
+   "time_utc": "2026-11-22 14:36:40",
+   "time_cot": "2026-11-22 09:36:40",
+   "to": "0x89ce01cc21c2cb1ea6b0fe720c3422b9e080b7a6",
+   "amount_raw": "50000000000000000000000",
+   "amount_flapjax": 50000
+  },
+  {
+   "tx": "0x6b150f9ef7859275f5115bfd2080b9f50a299df0067ee0f143ac30589a537b06",
+   "block": 135096356,
+   "timestamp_utc": 1795358269,
+   "time_utc": "2026-11-22 14:37:49",
+   "time_cot": "2026-11-22 09:37:49",
+   "to": "0xee0821be193086fe6648b8051e39510ac95b358f",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0x210c0383c67ba264ddc4e78da7c270cbbf5713dc2223ff07e3bbd1992e5c3fbf",
+   "block": 135126818,
+   "timestamp_utc": 1795371983,
+   "time_utc": "2026-11-22 18:26:23",
+   "time_cot": "2026-11-22 13:26:23",
+   "to": "0xdf7a33c22e70b21978c8471232040ce72f7656d0",
+   "amount_raw": "250000000000000000000000",
+   "amount_flapjax": 250000
+  },
+  {
+   "tx": "0xfe88cb2b7a65e39738af1452f88459182c3c50b2f2c8bbe4c97506d4624a0603",
+   "block": 135126870,
+   "timestamp_utc": 1795372006,
+   "time_utc": "2026-11-22 18:26:46",
+   "time_cot": "2026-11-22 13:26:46",
+   "to": "0xd825a982eeee752bd45895b7cc150bddb11e1716",
+   "amount_raw": "250000000000000000000000",
+   "amount_flapjax": 250000
+  },
+  {
+   "tx": "0x0812b309374fbcd32cdb4efdd36efeb8f1fbb91460c0e2d7c93ad21ab01f1a00",
+   "block": 135127040,
+   "timestamp_utc": 1795372083,
+   "time_utc": "2026-11-22 18:28:03",
+   "time_cot": "2026-11-22 13:28:03",
+   "to": "0xdf7a33c22e70b21978c8471232040ce72f7656d0",
+   "amount_raw": "50000000000000000000000",
+   "amount_flapjax": 50000
+  },
+  {
+   "tx": "0xbb539ace971dbaa9fd79c43924c700f6e3a3bbdde139d36cb04cf816df380059",
+   "block": 135127092,
+   "timestamp_utc": 1795372106,
+   "time_utc": "2026-11-22 18:28:26",
+   "time_cot": "2026-11-22 13:28:26",
+   "to": "0xd825a982eeee752bd45895b7cc150bddb11e1716",
+   "amount_raw": "50000000000000000000000",
+   "amount_flapjax": 50000
+  },
+  {
+   "tx": "0x25120612ad22e0bf98d301f12d33e36eb7880e51baf7f15c357700dfeae2d275",
+   "block": 135127180,
+   "timestamp_utc": 1795372146,
+   "time_utc": "2026-11-22 18:29:06",
+   "time_cot": "2026-11-22 13:29:06",
+   "to": "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0x2ebf07c2d52e575736c9b3215e9880a84133544d31bf46303b44a38d9b861530",
+   "block": 135246181,
+   "timestamp_utc": 1795425708,
+   "time_utc": "2026-11-23 09:21:48",
+   "time_cot": "2026-11-23 04:21:48",
+   "to": "0x49e8585db38e73f4910564c4768f6f6299ddf579",
+   "amount_raw": "100000000000000000000000",
+   "amount_flapjax": 100000
+  },
+  {
+   "tx": "0xacf43079bf53fe137a38ba27069563d118516e47e3d52de4e73c3cb01aedbce1",
+   "block": 135246231,
+   "timestamp_utc": 1795425731,
+   "time_utc": "2026-11-23 09:22:11",
+   "time_cot": "2026-11-23 04:22:11",
+   "to": "0x49e8585db38e73f4910564c4768f6f6299ddf579",
+   "amount_raw": "50000000000000000000000",
+   "amount_flapjax": 50000
+  },
+  {
+   "tx": "0xd5929a4f89beb86fb57328bc1f899e74a05077eb5d2d1b9f412c258db77dc5e3",
+   "block": 135246263,
+   "timestamp_utc": 1795425745,
+   "time_utc": "2026-11-23 09:22:25",
+   "time_cot": "2026-11-23 04:22:25",
+   "to": "0xd825a982eeee752bd45895b7cc150bddb11e1716",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0xe2f0ce794cbc4157526ee6fedd26bd73962399bb9e3a834256c6076804a9c193",
+   "block": 135286695,
+   "timestamp_utc": 1795443970,
+   "time_utc": "2026-11-23 14:26:10",
+   "time_cot": "2026-11-23 09:26:10",
+   "to": "0xaf7f0f0fe64e4304a6e48f89b714b21746f0c0f6",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0x2c128d7d28ee553f356eb1a03d18bc204a3130c6f61f6dfd1243a001040fb308",
+   "block": 135286713,
+   "timestamp_utc": 1795443978,
+   "time_utc": "2026-11-23 14:26:18",
+   "time_cot": "2026-11-23 09:26:18",
+   "to": "0xfb200657f7266157a45dfcc6c09690726daa24e6",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0x7a434f908c9dc0f985684d02f9f3d4ab08aa060399f6da4f19106c6f57d28a5d",
+   "block": 135318091,
+   "timestamp_utc": 1795458115,
+   "time_utc": "2026-11-23 18:21:55",
+   "time_cot": "2026-11-23 13:21:55",
+   "to": "0x9a90ea1ee894f92b1c1a8b9d9730a73ac051828e",
+   "amount_raw": "250000000000000000000000",
+   "amount_flapjax": 250000
+  },
+  {
+   "tx": "0xbed81e2e49535e8fb89a35962726f1ff2499c3c763034de992457129fc6ac5fb",
+   "block": 135318126,
+   "timestamp_utc": 1795458131,
+   "time_utc": "2026-11-23 18:22:11",
+   "time_cot": "2026-11-23 13:22:11",
+   "to": "0x9a90ea1ee894f92b1c1a8b9d9730a73ac051828e",
+   "amount_raw": "50000000000000000000000",
+   "amount_flapjax": 50000
+  },
+  {
+   "tx": "0xad19c29ef991afc0b7f83902133f18bd59bc1328a94bd8d43d71dd75920e28d8",
+   "block": 135318171,
+   "timestamp_utc": 1795458151,
+   "time_utc": "2026-11-23 18:22:31",
+   "time_cot": "2026-11-23 13:22:31",
+   "to": "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0x67c0b4a2a32805a160d741c99e44cfe5150fa7529ecbbb5950fac9f1ebce11d5",
+   "block": 135318723,
+   "timestamp_utc": 1795458399,
+   "time_utc": "2026-11-23 18:26:39",
+   "time_cot": "2026-11-23 13:26:39",
+   "to": "0xc18d159f57457b000b4e1f7354fad536f30de8f5",
+   "amount_raw": "100000000000000000000000",
+   "amount_flapjax": 100000
+  },
+  {
+   "tx": "0xd54bfd4896c778102941b86d5353f34753909d28e8235639c5bdc8fe3bf9c3ec",
+   "block": 135318742,
+   "timestamp_utc": 1795458408,
+   "time_utc": "2026-11-23 18:26:48",
+   "time_cot": "2026-11-23 13:26:48",
+   "to": "0xc18d159f57457b000b4e1f7354fad536f30de8f5",
+   "amount_raw": "50000000000000000000000",
+   "amount_flapjax": 50000
+  },
+  {
+   "tx": "0xf0e757dba8339dffc538c7633d9a0e3980f771001e043acd16905bf432076be2",
+   "block": 135390249,
+   "timestamp_utc": 1795490595,
+   "time_utc": "2026-11-24 03:23:15",
+   "time_cot": "2026-11-23 22:23:15",
+   "to": "0xcab1d8e772eb86328b3f663e6bb3af0a875fae16",
+   "amount_raw": "100000000000000000000000",
+   "amount_flapjax": 100000
+  },
+  {
+   "tx": "0x69bfdb1f6f3641e45968537dec6c9ee923f54f318ff3cd604f9be3f11324737e",
+   "block": 135413344,
+   "timestamp_utc": 1795500991,
+   "time_utc": "2026-11-24 06:16:31",
+   "time_cot": "2026-11-24 01:16:31",
+   "to": "0xaf7f0f0fe64e4304a6e48f89b714b21746f0c0f6",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0x3360f726befcb824587a4b57163a5d739750ace90384a1294086d2025ced5d83",
+   "block": 135437745,
+   "timestamp_utc": 1795511981,
+   "time_utc": "2026-11-24 09:19:41",
+   "time_cot": "2026-11-24 04:19:41",
+   "to": "0xfb200657f7266157a45dfcc6c09690726daa24e6",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0x5db73058c8a9919fd91443268c241002c453ddbc1319500d3894e331857bf59f",
+   "block": 135509246,
+   "timestamp_utc": 1795544169,
+   "time_utc": "2026-11-24 18:16:09",
+   "time_cot": "2026-11-24 13:16:09",
+   "to": "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0x4782083fa044b98cbd24d03f8a568bb9fd3d941efd6914cc9a0b2b6068c9771c",
+   "block": 135509265,
+   "timestamp_utc": 1795544177,
+   "time_utc": "2026-11-24 18:16:17",
+   "time_cot": "2026-11-24 13:16:17",
+   "to": "0x0fc2d96480cc26c0d3f7fe10e56bf5a211f3db8f",
+   "amount_raw": "15000000000000000000000",
+   "amount_flapjax": 15000
+  },
+  {
+   "tx": "0x4ccb19fd03b45f5081fb6a267ed0c2c74d6900ae35aef118dc4a47f815417b1f",
+   "block": 135509282,
+   "timestamp_utc": 1795544185,
+   "time_utc": "2026-11-24 18:16:25",
+   "time_cot": "2026-11-24 13:16:25",
+   "to": "0xb6d00a148ad63fd9ccdd484b687c6012ba1561e1",
+   "amount_raw": "15000000000000000000000",
+   "amount_flapjax": 15000
+  },
+  {
+   "tx": "0x3ca958924e17d8000a22f75a9631dda0a65531dab9970d72e3e33f735e21f25e",
+   "block": 135550709,
+   "timestamp_utc": 1795562828,
+   "time_utc": "2026-11-24 23:27:08",
+   "time_cot": "2026-11-24 18:27:08",
+   "to": "0x86545df67ec0f718fb5816cfd859a08f90d79f11",
+   "amount_raw": "15000000000000000000000",
+   "amount_flapjax": 15000
+  },
+  {
+   "tx": "0xaed5ee31297c8c69216988c5dd4fcf8715c0c9d004c169f2261d810ac309d712",
+   "block": 135580840,
+   "timestamp_utc": 1795576389,
+   "time_utc": "2026-11-25 03:13:09",
+   "time_cot": "2026-11-24 22:13:09",
+   "to": "0xda02162f9c851104c4ad070e096b52192c655ee4",
+   "amount_raw": "15000000000000000000000",
+   "amount_flapjax": 15000
+  },
+  {
+   "tx": "0x9384aa1c657d3f0722c818454b110b7dc38df0b7254b9ec76e6ada1d2124e244",
+   "block": 135606454,
+   "timestamp_utc": 1795587920,
+   "time_utc": "2026-11-25 06:25:20",
+   "time_cot": "2026-11-25 01:25:20",
+   "to": "0xaf7f0f0fe64e4304a6e48f89b714b21746f0c0f6",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0x679eec32e2c1ef3984752bc5f0f6e5c8603e333959c919b2163339b2b4ecaca3",
+   "block": 135606472,
+   "timestamp_utc": 1795587928,
+   "time_utc": "2026-11-25 06:25:28",
+   "time_cot": "2026-11-25 01:25:28",
+   "to": "0x75ca85a045b6648b31e335bc9742efebcaf778b4",
+   "amount_raw": "20000000000000000000000",
+   "amount_flapjax": 20000
+  },
+  {
+   "tx": "0xc0fca0bfa037f34408d7585b158bce255583ea012155eec788e3acc624096309",
+   "block": 135606490,
+   "timestamp_utc": 1795587936,
+   "time_utc": "2026-11-25 06:25:36",
+   "time_cot": "2026-11-25 01:25:36",
+   "to": "0x6e9c17439cf81247965f9543645cfc8e746c4588",
+   "amount_raw": "20000000000000000000000",
+   "amount_flapjax": 20000
+  },
+  {
+   "tx": "0xf0f1fe37323bdf8ce39b982892acc1ec2a6563dad88ba215bbe87a84d95a77d4",
+   "block": 135606550,
+   "timestamp_utc": 1795587963,
+   "time_utc": "2026-11-25 06:26:03",
+   "time_cot": "2026-11-25 01:26:03",
+   "to": "0x4d2a5410f0d0733c0448e91e47608ebdc918a806",
+   "amount_raw": "20000000000000000000000",
+   "amount_flapjax": 20000
+  },
+  {
+   "tx": "0xca95e19993afeba557849986b9c8d506cbb28a77f848086adf4180df3bd78b08",
+   "block": 135606568,
+   "timestamp_utc": 1795587971,
+   "time_utc": "2026-11-25 06:26:11",
+   "time_cot": "2026-11-25 01:26:11",
+   "to": "0xfb200657f7266157a45dfcc6c09690726daa24e6",
+   "amount_raw": "20000000000000000000000",
+   "amount_flapjax": 20000
+  },
+  {
+   "tx": "0xa8f01ca3273f18a8a73a938434fe0688a90d3a18a404053d27cba4fc005e1a1e",
+   "block": 135606586,
+   "timestamp_utc": 1795587979,
+   "time_utc": "2026-11-25 06:26:19",
+   "time_cot": "2026-11-25 01:26:19",
+   "to": "0x7da3ca7215a7d39e6f0f29dac6ead13024ac7744",
+   "amount_raw": "20000000000000000000000",
+   "amount_flapjax": 20000
+  },
+  {
+   "tx": "0x8e709bde4ae0b46f8cb0fd7a694afc44c472a738f2f06693fc4d58bf468f7a83",
+   "block": 135606603,
+   "timestamp_utc": 1795587987,
+   "time_utc": "2026-11-25 06:26:27",
+   "time_cot": "2026-11-25 01:26:27",
+   "to": "0xc00d98e7c3ba26c811a0763dbdc58b3c368b0fab",
+   "amount_raw": "20000000000000000000000",
+   "amount_flapjax": 20000
+  },
+  {
+   "tx": "0x6d9392a21e2dadcf181756375a34283a174f857972c42dcda50dbb89d8c58057",
+   "block": 135606623,
+   "timestamp_utc": 1795587996,
+   "time_utc": "2026-11-25 06:26:36",
+   "time_cot": "2026-11-25 01:26:36",
+   "to": "0xab97087102fa0d6a9373aaa5473224d00ae782f7",
+   "amount_raw": "20000000000000000000000",
+   "amount_flapjax": 20000
+  },
+  {
+   "tx": "0x6e9577c5de35e84cfb6af331d313efbb8f7a1b15bc6e7979bde5dd06057ddb72",
+   "block": 135606641,
+   "timestamp_utc": 1795588004,
+   "time_utc": "2026-11-25 06:26:44",
+   "time_cot": "2026-11-25 01:26:44",
+   "to": "0xd01f18a13e8d84da238e2e0f18b4f81de5670dca",
+   "amount_raw": "20000000000000000000000",
+   "amount_flapjax": 20000
+  },
+  {
+   "tx": "0xa8d12d4d6b0b3bc8b0b1be5bf5a8e1dfacc099061fcfb98a4821fd0b2336b8af",
+   "block": 135606658,
+   "timestamp_utc": 1795588011,
+   "time_utc": "2026-11-25 06:26:51",
+   "time_cot": "2026-11-25 01:26:51",
+   "to": "0x8043ed9e7b0b46322f2932de92fb5ec0a5a031fe",
+   "amount_raw": "20000000000000000000000",
+   "amount_flapjax": 20000
+  },
+  {
+   "tx": "0x94b728b063e30822fed73cfe93f6b05ed68555f2247e35aa6a69f754430dfe6c",
+   "block": 135606721,
+   "timestamp_utc": 1795588040,
+   "time_utc": "2026-11-25 06:27:20",
+   "time_cot": "2026-11-25 01:27:20",
+   "to": "0x207581ac0916523f674ba74d17910e2e2f7e51a0",
+   "amount_raw": "20000000000000000000000",
+   "amount_flapjax": 20000
+  },
+  {
+   "tx": "0x8827a168be68eac7d844cf297015655f5662ddc4135800011232b154a5773e06",
+   "block": 135606738,
+   "timestamp_utc": 1795588047,
+   "time_utc": "2026-11-25 06:27:27",
+   "time_cot": "2026-11-25 01:27:27",
+   "to": "0x128edc3f509f19c7dcf866c9655f6b6e41db3ff6",
+   "amount_raw": "20000000000000000000000",
+   "amount_flapjax": 20000
+  },
+  {
+   "tx": "0x855ee8afc640a29a5460f818ac27126a85e43785df13eb52852b7d1daba485fd",
+   "block": 135606756,
+   "timestamp_utc": 1795588056,
+   "time_utc": "2026-11-25 06:27:36",
+   "time_cot": "2026-11-25 01:27:36",
+   "to": "0xe1977ff4e6bb3ed670ebd1453690044495826104",
+   "amount_raw": "20000000000000000000000",
+   "amount_flapjax": 20000
+  },
+  {
+   "tx": "0x0870209977b9a3e877f8d343b3b66e5b4b91f2481a2ba3e0c7d216999bf3ee13",
+   "block": 135606774,
+   "timestamp_utc": 1795588064,
+   "time_utc": "2026-11-25 06:27:44",
+   "time_cot": "2026-11-25 01:27:44",
+   "to": "0xeb50468f2bb2af90cad3b684f5481398a5d40ab9",
+   "amount_raw": "20000000000000000000000",
+   "amount_flapjax": 20000
+  },
+  {
+   "tx": "0x4f017c9b5e9788000c5e673336b6c8af7cdecf53f6bf1c6f31a43d9191ffbc96",
+   "block": 135629113,
+   "timestamp_utc": 1795598120,
+   "time_utc": "2026-11-25 09:15:20",
+   "time_cot": "2026-11-25 04:15:20",
+   "to": "0xfb200657f7266157a45dfcc6c09690726daa24e6",
+   "amount_raw": "25000000000000000000000",
+   "amount_flapjax": 25000
+  },
+  {
+   "tx": "0xe787fe9bcbe85056803abbb1fa856fd7ed299d479f29d94ba45df535f15a74fc",
+   "block": 135702457,
+   "timestamp_utc": 1795631147,
+   "time_utc": "2026-11-25 18:25:47",
+   "time_cot": "2026-11-25 13:25:47",
+   "to": "0xa8962d89a8011fc3a03998104f9c1daac3ce9275",
+   "amount_raw": "100000000000000000000000",
+   "amount_flapjax": 100000
+  },
+  {
+   "tx": "0xab34b0c9fae3ae44f389f21f6d1ed79117e39fcf673c9acda1cc6a0b761c0309",
+   "block": 135702474,
+   "timestamp_utc": 1795631155,
+   "time_utc": "2026-11-25 18:25:55",
+   "time_cot": "2026-11-25 13:25:55",
+   "to": "0xa8962d89a8011fc3a03998104f9c1daac3ce9275",
+   "amount_raw": "50000000000000000000000",
+   "amount_flapjax": 50000
+  }
+ ],
+ "recipients": {
+  "0x0fc2d96480cc26c0d3f7fe10e56bf5a211f3db8f": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135875504, 2026-11-26). Never funded with BNB.",
+   "flapjax_received": 15000,
+   "transfer_count": 1
+  },
+  "0x128edc3f509f19c7dcf866c9655f6b6e41db3ff6": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135875504, 2026-11-26). Never funded with BNB.",
+   "flapjax_received": 20000,
+   "transfer_count": 1
+  },
+  "0x207581ac0916523f674ba74d17910e2e2f7e51a0": {
+   "first_funder": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+   "funder_tx": "0xd37ebe8703b812f599481ef5cbc0c31513d72f99cb5dd0233e2590315c9d5d01",
+   "funder_block": 126835347,
+   "funder_time_cot": "2026-10-10 08:25:04",
+   "funder_amount_bnb": "0.0005",
+   "evidence": "First nonzero BNB balance at block 126835347 (balance 0 at block 126835346; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: value transfer from 0x7c34e9e21ee28a49ff0b84b61774119e6633359f, input 0x.",
+   "flapjax_received": 20000,
+   "transfer_count": 1
+  },
+  "0x3caf985d1ab6fb0f62c5a50e4c696761577a469c": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135296511, 2026-11-23). Never funded with BNB. Re-checked at latest block 135875504 (2026-11-26): still EOA, nonce 0, balance 0 \u2014 never funded with BNB.",
+   "flapjax_received": 300000,
+   "transfer_count": 2
+  },
+  "0x49e8585db38e73f4910564c4768f6f6299ddf579": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135875504, 2026-11-26). Never funded with BNB.",
+   "flapjax_received": 150000,
+   "transfer_count": 2
+  },
+  "0x4d2a5410f0d0733c0448e91e47608ebdc918a806": {
+   "first_funder": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+   "funder_tx": "0xcd51710694efd218bc9a6f5e913f8f7bfa54358f4d0cc769c0314973b348365e",
+   "funder_block": 126835354,
+   "funder_time_cot": "2026-10-10 08:25:07",
+   "funder_amount_bnb": "0.0005",
+   "evidence": "First nonzero BNB balance at block 126835354 (balance 0 at block 126835353; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: value transfer from 0x7c34e9e21ee28a49ff0b84b61774119e6633359f, input 0x.",
+   "flapjax_received": 20000,
+   "transfer_count": 1
+  },
+  "0x51a6877756bb4780d5822761266c6384320063ce": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135875504, 2026-11-26). Never funded with BNB.",
+   "flapjax_received": 150000,
+   "transfer_count": 2
+  },
+  "0x56b40205e0f8cd49eecb253ae82a5308f45a1cf3": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (2026-11-21). An EOA that never sent a transaction and holds 0 BNB cannot have received BNB: any BNB received would still be in the balance. Never funded with BNB. Re-checked at latest block 135875504 (2026-11-26): still EOA, nonce 0, balance 0 \u2014 never funded with BNB.",
+   "flapjax_received": 15000,
+   "transfer_count": 1
+  },
+  "0x6e9c17439cf81247965f9543645cfc8e746c4588": {
+   "first_funder": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+   "funder_tx": "0x65e58d7da0cfd58356a22da9786c98e1f804e57ec3c560d5d95fe3dc6a16412e",
+   "funder_block": 126835365,
+   "funder_time_cot": "2026-10-10 08:25:12",
+   "funder_amount_bnb": "0.0005",
+   "evidence": "First nonzero BNB balance at block 126835365 (balance 0 at block 126835364; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: value transfer from 0x7c34e9e21ee28a49ff0b84b61774119e6633359f, input 0x.",
+   "flapjax_received": 20000,
+   "transfer_count": 1
+  },
+  "0x74dd9fdbf1e6a71d2c427a572950d4f05cf78a3e": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135875504, 2026-11-26). Never funded with BNB.",
+   "flapjax_received": 150000,
+   "transfer_count": 2
+  },
+  "0x75ca85a045b6648b31e335bc9742efebcaf778b4": {
+   "first_funder": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+   "funder_tx": "0x304ec74b18ebd7bcb8ad433b0d69f9d91c76589eefbcd7915ae69fa94e1111b3",
+   "funder_block": 126835373,
+   "funder_time_cot": "2026-10-10 08:25:16",
+   "funder_amount_bnb": "0.0005",
+   "evidence": "First nonzero BNB balance at block 126835373 (balance 0 at block 126835372; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: value transfer from 0x7c34e9e21ee28a49ff0b84b61774119e6633359f, input 0x.",
+   "flapjax_received": 20000,
+   "transfer_count": 1
+  },
+  "0x7cb74499c67a328df6dec491652faab2aed00bc3": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135296511, 2026-11-23). Never funded with BNB. Re-checked at latest block 135875504 (2026-11-26): still EOA, nonce 0, balance 0 \u2014 never funded with BNB.",
+   "flapjax_received": 15000,
+   "transfer_count": 1
+  },
+  "0x7da3ca7215a7d39e6f0f29dac6ead13024ac7744": {
+   "first_funder": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+   "funder_tx": "0x3928442600781a153324727589cded6a64f2218de289ebfde2279fcc45d5c881",
+   "funder_block": 126835382,
+   "funder_time_cot": "2026-10-10 08:25:20",
+   "funder_amount_bnb": "0.0005",
+   "evidence": "First nonzero BNB balance at block 126835382 (balance 0 at block 126835381; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: value transfer from 0x7c34e9e21ee28a49ff0b84b61774119e6633359f, input 0x.",
+   "flapjax_received": 20000,
+   "transfer_count": 1
+  },
+  "0x8043ed9e7b0b46322f2932de92fb5ec0a5a031fe": {
+   "first_funder": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+   "funder_tx": "0x1c593e76c1601de689e80cf2280a4b55fefd942606b9d7561bfd8650fff68c66",
+   "funder_block": 126835391,
+   "funder_time_cot": "2026-10-10 08:25:24",
+   "funder_amount_bnb": "0.0005",
+   "evidence": "First nonzero BNB balance at block 126835391 (balance 0 at block 126835390; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: value transfer from 0x7c34e9e21ee28a49ff0b84b61774119e6633359f, input 0x.",
+   "flapjax_received": 20000,
+   "transfer_count": 1
+  },
+  "0x86545df67ec0f718fb5816cfd859a08f90d79f11": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": 8383429,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "DRAINED WALLET, earliest episode bounded by first outgoing tx at block 8385985: first nonzero balance at block 8383429 (balance 0 at 8383428; 0 at spot checks), but 0 direct value txs in that block \u2014 internal funding or ambiguous. Needs manual review.",
+   "flapjax_received": 15000,
+   "transfer_count": 1
+  },
+  "0x89ce01cc21c2cb1ea6b0fe720c3422b9e080b7a6": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135876005, 2026-11-26). Never funded with BNB.",
+   "flapjax_received": 150000,
+   "transfer_count": 2
+  },
+  "0x8eefb57b8b45e0671aad79226033d24b0456bbd4": {
+   "first_funder": "0x72b39d562635d3e889af89880cc633ae2a284f8a",
+   "funder_tx": "0x8e123cc5fbf4bff0abe0081eeb63d259a4af4d87b7f8d54cd19ded71e1d8a3c2",
+   "funder_block": 46636417,
+   "funder_time_cot": "2025-02-13 18:51:22",
+   "funder_amount_bnb": "0.0124242419",
+   "evidence": "First nonzero BNB balance at block 46636417 (balance 0 at block 46636416; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: direct value transfer from 0x72b39d562635d3e889af89880cc633ae2a284f8a, input 0x. Balance stayed > 0 at 60M/80M/100M/120M/130M (no zero-gap re-funding). Carried from the verified Q103/Q104 audit (same recipient, same funding block/tx).",
+   "flapjax_received": 300000,
+   "transfer_count": 2
+  },
+  "0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135296511, 2026-11-23). Never funded with BNB. Re-checked at latest block 135876005 (2026-11-26): still EOA, nonce 0, balance 0 \u2014 never funded with BNB.",
+   "flapjax_received": 125000,
+   "transfer_count": 5
+  },
+  "0x9a90ea1ee894f92b1c1a8b9d9730a73ac051828e": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135876005, 2026-11-26). Never funded with BNB.",
+   "flapjax_received": 300000,
+   "transfer_count": 2
+  },
+  "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c": {
+   "first_funder": "0xa5a5491bca93dd4c076e4906e79e7673f4a5a142",
+   "funder_tx": "0x9a2aad5e93baea6dbee144b4a9615172a6dd82eddd26007186436a39caa27639",
+   "funder_block": 132005597,
+   "funder_time_cot": "2026-11-06 07:04:40",
+   "funder_amount_bnb": "0.000193009353538407",
+   "evidence": "First nonzero BNB balance at block 132005597 (balance 0 at block 132005596; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: direct value transfer from 0xa5a5491bca93dd4c076e4906e79e7673f4a5a142, input 0xf297dd3c... (32-byte input to an EOA). Same funding block/tx as independently found in the Q103 audit (2026-11-21). Carried from the verified Q103/Q104 audit (same recipient, same funding block/tx).",
+   "flapjax_received": 150000,
+   "transfer_count": 6
+  },
+  "0xa4c86f4e9d9ec8990f843aa49470083cece5f908": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (2026-11-21). Never funded with BNB. Re-checked at latest block 135876005 (2026-11-26): still EOA, nonce 0, balance 0 \u2014 never funded with BNB.",
+   "flapjax_received": 15000,
+   "transfer_count": 1
+  },
+  "0xa8962d89a8011fc3a03998104f9c1daac3ce9275": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135876005, 2026-11-26). Never funded with BNB.",
+   "flapjax_received": 150000,
+   "transfer_count": 2
+  },
+  "0xab97087102fa0d6a9373aaa5473224d00ae782f7": {
+   "first_funder": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+   "funder_tx": "0x1c34477913e3f76b020b4c13819f73af3f1ffcc62c9a8f191f90dc73d97efed6",
+   "funder_block": 126835400,
+   "funder_time_cot": "2026-10-10 08:25:28",
+   "funder_amount_bnb": "0.0005",
+   "evidence": "First nonzero BNB balance at block 126835400 (balance 0 at block 126835399; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: value transfer from 0x7c34e9e21ee28a49ff0b84b61774119e6633359f, input 0x.",
+   "flapjax_received": 20000,
+   "transfer_count": 1
+  },
+  "0xac958f0925a31a2c3844179ab62f12d480baa76d": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (2026-11-21). Never funded with BNB. Re-checked at latest block 135876005 (2026-11-26): still EOA, nonce 0, balance 0 \u2014 never funded with BNB.",
+   "flapjax_received": 15000,
+   "transfer_count": 1
+  },
+  "0xaf7f0f0fe64e4304a6e48f89b714b21746f0c0f6": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (2026-11-21). Never funded with BNB. Re-checked at latest block 135876005 (2026-11-26): still EOA, nonce 0, balance 0 \u2014 never funded with BNB.",
+   "flapjax_received": 125000,
+   "transfer_count": 5
+  },
+  "0xb6d00a148ad63fd9ccdd484b687c6012ba1561e1": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135876005, 2026-11-26). Never funded with BNB.",
+   "flapjax_received": 15000,
+   "transfer_count": 1
+  },
+  "0xc00d98e7c3ba26c811a0763dbdc58b3c368b0fab": {
+   "first_funder": "0xc76c41cd1ab2c6a730865cd58cfedfada6e631ab",
+   "funder_tx": "0xa96dd77a0432f87e2fb7632589a739728e783a2ed9f14d22692561d74c01b2bc",
+   "funder_block": 125300489,
+   "funder_time_cot": "2026-10-02 08:28:54",
+   "funder_amount_bnb": "0.00250724",
+   "evidence": "First nonzero BNB balance at block 125300489 (balance 0 at block 125300488; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: value transfer from 0xc76c41cd1ab2c6a730865cd58cfedfada6e631ab, input 0x.",
+   "flapjax_received": 20000,
+   "transfer_count": 1,
+   "funder_of_funder": {
+    "first_funder": "0x8b0397224078cc97e9940a0c2ac1552f1792946a",
+    "funder_tx": "0xe12b3d8638eb14d0a0cdd0fd3355bc30b4aec041718b35785971748b63e36ecc",
+    "funder_block": 119729122,
+    "funder_time_cot": "2026-09-03 07:46:19",
+    "funder_amount_bnb": "5.0"
+   }
+  },
+  "0xc18d159f57457b000b4e1f7354fad536f30de8f5": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135876005, 2026-11-26). Never funded with BNB.",
+   "flapjax_received": 150000,
+   "transfer_count": 2
+  },
+  "0xca58696564492ef9c3229c89072365b253bda246": {
+   "first_funder": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+   "funder_tx": "0x87443eff758296585f6d6eb7b68800ea6c73f143239e60541a6ef5b1f072d456",
+   "funder_block": 130097514,
+   "funder_time_cot": "2026-10-27 08:29:06",
+   "funder_amount_bnb": "0.0005",
+   "evidence": "First nonzero BNB balance at block 130097514 (balance 0 at block 130097513; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: plain 0.0005 BNB transfer FROM THE TREASURY (0x7c34e9e21ee28a49ff0b84b61774119e6633359f), input 0x. Carried from the verified Q103/Q104 audit (same recipient, same funding block/tx).",
+   "flapjax_received": 15000,
+   "transfer_count": 1
+  },
+  "0xcab1d8e772eb86328b3f663e6bb3af0a875fae16": {
+   "first_funder": "0x095314fa1bb04b390bd4f20674439e2f909a18ab",
+   "funder_tx": "0xf88c9f5a01f7eb8029a6997fd9ddfe183ba4c1000a61f40b07aa2199b9011c97",
+   "funder_block": 128904309,
+   "funder_time_cot": "2026-10-21 03:15:10",
+   "funder_amount_bnb": "0.0001",
+   "evidence": "First nonzero BNB balance at block 128904309 (balance 0 at block 128904308; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: value transfer from 0x095314fa1bb04b390bd4f20674439e2f909a18ab, input 0x.",
+   "flapjax_received": 100000,
+   "transfer_count": 1,
+   "funder_of_funder": {
+    "first_funder": "0x1d0337d2062eb3e512e2fe55b2e7a73bee371306",
+    "funder_tx": "0xf0ec3e0ea9c149144ce87f3f853603e9bc210b24f7763be82696002b854e00e7",
+    "funder_block": 101131909,
+    "funder_time_cot": "2026-05-29 09:39:48",
+    "funder_amount_bnb": "0.001039104464129675"
+   }
+  },
+  "0xd01f18a13e8d84da238e2e0f18b4f81de5670dca": {
+   "first_funder": "0xe9b7b5192ca560abc0bc645a4f3b47968f39c464",
+   "funder_tx": "0xe3208eef0fe037a2dc6082ff107286205bbcd12b38cd1580c63b40cece2b259e",
+   "funder_block": 88015063,
+   "funder_time_cot": "2026-03-21 23:56:41",
+   "funder_amount_bnb": "1.0999788975",
+   "evidence": "First nonzero BNB balance at block 88015063 (balance 0 at block 88015062; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: value transfer from 0xe9b7b5192ca560abc0bc645a4f3b47968f39c464, input 0x.",
+   "flapjax_received": 20000,
+   "transfer_count": 1,
+   "funder_of_funder": {
+    "note": "lookup failed: balance at hi 135876005 not > 0"
+   }
+  },
+  "0xd825a982eeee752bd45895b7cc150bddb11e1716": {
+   "first_funder": "0x2ea4e3b88bf3fbdf65ed276fd6427da997b369f1",
+   "funder_tx": "0xeb42833a2dee6924d76e731cfa2ac4edf15ad46d7bed4d3054f95209a6ae7629",
+   "funder_block": 128758124,
+   "funder_time_cot": "2026-10-20 08:58:32",
+   "funder_amount_bnb": "0.00010074575",
+   "evidence": "First nonzero BNB balance at block 128758124 (balance 0 at block 128758123; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: value transfer from 0x2ea4e3b88bf3fbdf65ed276fd6427da997b369f1, input 0x.",
+   "flapjax_received": 325000,
+   "transfer_count": 3,
+   "funder_of_funder": {
+    "note": "lookup failed: balance at hi 135876005 not > 0"
+   }
+  },
+  "0xda02162f9c851104c4ad070e096b52192c655ee4": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135876005, 2026-11-26). Never funded with BNB.",
+   "flapjax_received": 15000,
+   "transfer_count": 1
+  },
+  "0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135296511, 2026-11-23). Never funded with BNB. Re-checked at latest block 135876005 (2026-11-26): still EOA, nonce 0, balance 0 \u2014 never funded with BNB.",
+   "flapjax_received": 150000,
+   "transfer_count": 2
+  },
+  "0xdf7a33c22e70b21978c8471232040ce72f7656d0": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135876005, 2026-11-26). Never funded with BNB.",
+   "flapjax_received": 300000,
+   "transfer_count": 2
+  },
+  "0xe1977ff4e6bb3ed670ebd1453690044495826104": {
+   "first_funder": "0xa95b83af96d0b8a90bd507f2bd82ad8f3dbb86bc",
+   "funder_tx": "0x07cae36d702e2c907324ebb4e77374185441cb61d16d907eedf63486a6052f46",
+   "funder_block": 36023645,
+   "funder_time_cot": "2024-02-10 16:10:02",
+   "funder_amount_bnb": "0.0045",
+   "evidence": "First nonzero BNB balance at block 36023645 (balance 0 at block 36023644; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: value transfer from 0xa95b83af96d0b8a90bd507f2bd82ad8f3dbb86bc, input 0x.",
+   "flapjax_received": 20000,
+   "transfer_count": 1,
+   "funder_of_funder": {
+    "first_funder": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "funder_tx": "0xb4e9abdf47d0f921e398a70ffa56b5ca4eafec02a8195faf9edf4bb363b49eea",
+    "funder_block": 12854745,
+    "funder_time_cot": "2021-11-22 01:14:28",
+    "funder_amount_bnb": "1.0"
+   }
+  },
+  "0xeb50468f2bb2af90cad3b684f5481398a5d40ab9": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135876005, 2026-11-26). Never funded with BNB.",
+   "flapjax_received": 20000,
+   "transfer_count": 1
+  },
+  "0xee0821be193086fe6648b8051e39510ac95b358f": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135876005, 2026-11-26). Never funded with BNB.",
+   "flapjax_received": 25000,
+   "transfer_count": 1
+  },
+  "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6": {
+   "first_funder": null,
+   "funder_tx": null,
+   "funder_block": null,
+   "funder_time_cot": null,
+   "funder_amount_bnb": null,
+   "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (block 135296511, 2026-11-23). Never funded with BNB. Re-checked at latest block 135876005 (2026-11-26): still EOA, nonce 0, balance 0 \u2014 never funded with BNB.",
+   "flapjax_received": 15000,
+   "transfer_count": 1
+  },
+  "0xfb200657f7266157a45dfcc6c09690726daa24e6": {
+   "first_funder": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+   "funder_tx": "0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7",
+   "funder_block": 126835408,
+   "funder_time_cot": "2026-10-10 08:25:31",
+   "funder_amount_bnb": "0.0005",
+   "evidence": "First nonzero BNB balance at block 126835408 (balance 0 at block 126835407; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: value transfer from 0x7c34e9e21ee28a49ff0b84b61774119e6633359f, input 0x.",
+   "flapjax_received": 120000,
+   "transfer_count": 5
+  },
+  "0xfd5efa5c47fb3be071b2fd38fc88dfa30318c5d2": {
+   "first_funder": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+   "funder_tx": "0x13ff2afcbc50a6ef03f603650ad84642c23c9c26a896612e8e16f5698e6ef2c6",
+   "funder_block": 126835416,
+   "funder_time_cot": "2026-10-10 08:25:35",
+   "funder_amount_bnb": "0.0005",
+   "evidence": "First nonzero BNB balance at block 126835416 (balance 0 at block 126835415; 0 at spot checks 1M/5M/20M blocks earlier). Funding tx in that block: plain 0.0005 BNB transfer FROM THE TREASURY, input 0x. Carried from the verified Q103/Q104 audit (same recipient, same funding block/tx).",
+   "flapjax_received": 15000,
+   "transfer_count": 1
+  }
+ },
+ "groups": {
+  "never_received_bnb": [
+   "0x0fc2d96480cc26c0d3f7fe10e56bf5a211f3db8f",
+   "0x128edc3f509f19c7dcf866c9655f6b6e41db3ff6",
+   "0x3caf985d1ab6fb0f62c5a50e4c696761577a469c",
+   "0x49e8585db38e73f4910564c4768f6f6299ddf579",
+   "0x51a6877756bb4780d5822761266c6384320063ce",
+   "0x56b40205e0f8cd49eecb253ae82a5308f45a1cf3",
+   "0x74dd9fdbf1e6a71d2c427a572950d4f05cf78a3e",
+   "0x7cb74499c67a328df6dec491652faab2aed00bc3",
+   "0x89ce01cc21c2cb1ea6b0fe720c3422b9e080b7a6",
+   "0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c",
+   "0x9a90ea1ee894f92b1c1a8b9d9730a73ac051828e",
+   "0xa4c86f4e9d9ec8990f843aa49470083cece5f908",
+   "0xa8962d89a8011fc3a03998104f9c1daac3ce9275",
+   "0xac958f0925a31a2c3844179ab62f12d480baa76d",
+   "0xaf7f0f0fe64e4304a6e48f89b714b21746f0c0f6",
+   "0xb6d00a148ad63fd9ccdd484b687c6012ba1561e1",
+   "0xc18d159f57457b000b4e1f7354fad536f30de8f5",
+   "0xda02162f9c851104c4ad070e096b52192c655ee4",
+   "0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae",
+   "0xdf7a33c22e70b21978c8471232040ce72f7656d0",
+   "0xeb50468f2bb2af90cad3b684f5481398a5d40ab9",
+   "0xee0821be193086fe6648b8051e39510ac95b358f",
+   "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6"
+  ],
+  "0x7c34e9e21ee28a49ff0b84b61774119e6633359f": [
+   "0x207581ac0916523f674ba74d17910e2e2f7e51a0",
+   "0x4d2a5410f0d0733c0448e91e47608ebdc918a806",
+   "0x6e9c17439cf81247965f9543645cfc8e746c4588",
+   "0x75ca85a045b6648b31e335bc9742efebcaf778b4",
+   "0x7da3ca7215a7d39e6f0f29dac6ead13024ac7744",
+   "0x8043ed9e7b0b46322f2932de92fb5ec0a5a031fe",
+   "0xab97087102fa0d6a9373aaa5473224d00ae782f7",
+   "0xca58696564492ef9c3229c89072365b253bda246",
+   "0xfb200657f7266157a45dfcc6c09690726daa24e6",
+   "0xfd5efa5c47fb3be071b2fd38fc88dfa30318c5d2"
+  ],
+  "ambiguous_internal_funding": [
+   "0x86545df67ec0f718fb5816cfd859a08f90d79f11"
+  ],
+  "0x72b39d562635d3e889af89880cc633ae2a284f8a": [
+   "0x8eefb57b8b45e0671aad79226033d24b0456bbd4"
+  ],
+  "0xa5a5491bca93dd4c076e4906e79e7673f4a5a142": [
+   "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c"
+  ],
+  "0xc76c41cd1ab2c6a730865cd58cfedfada6e631ab": [
+   "0xc00d98e7c3ba26c811a0763dbdc58b3c368b0fab"
+  ],
+  "0x095314fa1bb04b390bd4f20674439e2f909a18ab": [
+   "0xcab1d8e772eb86328b3f663e6bb3af0a875fae16"
+  ],
+  "0xe9b7b5192ca560abc0bc645a4f3b47968f39c464": [
+   "0xd01f18a13e8d84da238e2e0f18b4f81de5670dca"
+  ],
+  "0x2ea4e3b88bf3fbdf65ed276fd6427da997b369f1": [
+   "0xd825a982eeee752bd45895b7cc150bddb11e1716"
+  ],
+  "0xa95b83af96d0b8a90bd507f2bd82ad8f3dbb86bc": [
+   "0xe1977ff4e6bb3ed670ebd1453690044495826104"
+  ]
+ },
+ "totals": {
+  "transfer_count_covered_slice": 71,
+  "distinct_recipients_covered_slice": 41,
+  "total_flapjax_raw_covered_slice": "3625000000000000000000000",
+  "total_flapjax_covered_slice": 3625000,
+  "note": "Totals cover Nov 19-25 only (71 transfers). Nov 11-18 transfers are unknown until that slice is scanned; the true Q106 totals will be higher."
+ },
+ "totals_by_day": {
+  "2026-11-19": {
+   "transfers": 11,
+   "flapjax": 225000,
+   "distinct_recipients": 8
+  },
+  "2026-11-20": {
+   "transfers": 10,
+   "flapjax": 830000,
+   "distinct_recipients": 7
+  },
+  "2026-11-21": {
+   "transfers": 4,
+   "flapjax": 200000,
+   "distinct_recipients": 3
+  },
+  "2026-11-22": {
+   "transfers": 11,
+   "flapjax": 975000,
+   "distinct_recipients": 7
+  },
+  "2026-11-23": {
+   "transfers": 11,
+   "flapjax": 800000,
+   "distinct_recipients": 8
+  },
+  "2026-11-24": {
+   "transfers": 7,
+   "flapjax": 135000,
+   "distinct_recipients": 7
+  },
+  "2026-11-25": {
+   "transfers": 17,
+   "flapjax": 460000,
+   "distinct_recipients": 15
+  }
+ },
+ "uncoveredTx": "0xfe88cb2b7a65e39738af1452f88459182c3c50b2f2c8bbe4c97506d4624a0603",
+ "uncoveredTx_note": "Chosen 0xfe88cb2b7a65e39738af1452f88459182c3c50b2f2c8bbe4c97506d4624a0603: 250,000 FLAPJAX (joint-largest single transfer in the covered Nov 19-25 slice), 2026-11-22 13:26:46 COT, block 135126870, treasury -> 0xd825a982eeee752bd45895b7cc150bddb11e1716. Recipient's first BNB funding is fully traced: 0.00010074575 BNB from 0x2ea4e3b88bf3fbdf65ed276fd6427da997b369f1 at block 128758124, tx 0xeb42833a2dee6924d76e731cfa2ac4edf15ad46d7bed4d3054f95209a6ae7629. The other two 250,000 FLAPJAX transfers (0x210c0383... -> 0xdf7a33c2..., 0x7a434f90... -> 0x9a90ea1e...) went to wallets that never received any BNB; they are listed as unexplained in audit.md. Receipt of the chosen tx verified (status 1, from treasury, to token contract, amount matches). COLLISION RISK: one earlier submission exists (SilverSpiralStalker, SUB-NAZNRQGY, 2026-11-26T14:24:55Z) whose uncovered_tx is not visible (403 on preview); if it used this same tx, this submission would collide. The choice is defensible on the chain evidence alone; the collision cannot be ruled out without seeing the earlier submission.",
+ "methodology": "Block range by binary search on eth_getBlockByNumber timestamps against public BSC RPCs (neighbors verified: 132908524 = 2026-11-11 04:59:59 UTC, 132908525 = 05:00:00 UTC, 135786969 = 2026-11-26 04:59:59 UTC, 135786970 = 05:00:00 UTC). Transfers Nov 21-25: eth_getLogs over the full 959,553-block range in 500-block chunks (1920 chunks) via rpc-bsc.48.club, 4 parallel workers; all 1920 chunks completed, 0 failed, 50 logs found. Nov 19-20 transfers are taken from the verified Q103/Q104 audits (same method, same token/treasury) and their receipts were re-verified in this run. Every transfer in the covered slice was verified by eth_getTransactionReceipt (Blast archive RPC): status 1, from = treasury, to = token contract, receipt block = log block, receipt Transfer log matches recipient + raw amount. Amounts are exact integer raw values (18 decimals); totals computed from integers, not floats. First funders: historical eth_getBalance via the Blast public RPC (archive-capable) + binary search for the first nonzero-balance block; funding tx identified from that block's full transaction list; pre-funding spot checks at -1M/-5M/-20M blocks all 0; intermediate-balance gap checks. Never-funded proof: eth_getCode=0x (EOA) + nonce 0 + balance 0 at latest.",
+ "limitations": [
+  "Nov 11-18 NOT scanned: every free archive eth_getLogs route failed from this VM at audit time \u2014 Blast/Alchemy public API rate-limited on eth_getLogs (retried over ~2h, incl. after a 4-minute cooldown), Binance dataseeds -32005 'limit exceeded' on all variants incl. single-block queries, dRPC public endpoint rate-limited, 1rpc usage limit reached (-32001), publicnode returns [] for known old logs (broken/pruned log index) plus -32005 rate limits, rpc-bsc.48.club prunes headers older than ~6 days (log boundary ~block 13472xxxx, midday Nov 20 COT), BscScan web/API 403, Etherscan V2 keyless 'Free API access is not supported for this chain', Routescan 'chain not supported', Blockscout 404, FloppyData proxy pool unusable from this VM (407/empty responses). No BscScan/Etherscan API key exists in this workspace. Unblockers: a free BscScan/Etherscan API key, waiting for the public-endpoint quotas to reset, or running the scan from a machine with a fresh egress IP.",
+  "Q103/Q104 transfer lists are reused, not re-scanned: their receipts were re-verified in this run (11/11 + 10/10) and their funder records were carried over with a fresh never-funded re-check at the latest block for the never-funded recipients.",
+  "First-funder search assumes a wallet's BNB balance does not return to exactly 0 and get re-funded before the found block; gap checks at intermediate blocks were run for funded recipients (see funders.json evidence).",
+  "BscScan links in audit.md could not be click-verified from this VM (403); they use the standard https://bscscan.com/tx/<hash> format. All transfers were instead verified by transaction receipts from the Blast archive RPC."
+ ],
+ "checked_at": "2026-11-26 (WIB), latest block observed during checks: see bounds_recent.json / funders.json"
+}
